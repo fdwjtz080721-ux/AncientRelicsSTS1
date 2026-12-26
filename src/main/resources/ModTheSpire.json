@@ -1,0 +1,11 @@
+{
+  "modid": "ancientrelics",
+  "name": "Ancient Relics",
+  "author_list": ["fdwjtz080721-ux"],
+  "description": "Ports selected Ancient Relics from Slay the Spire 2 Beta to Slay the Spire 1.",
+  "version": "0.1.0",
+  "sts_version": "12-18-2022",
+  "mts_version": "3.31.0",
+  "dependencies": ["basemod"],
+  "optional_dependencies": []
+}
