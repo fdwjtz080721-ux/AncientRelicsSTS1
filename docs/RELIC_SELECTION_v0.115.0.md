@@ -6,16 +6,11 @@
 
 - 非涅奥先古池原始唯一遗物：**72 件**。
 - 与一代原版重合并排除：**11 件**。
-- 最终候选：**61 件**。
+- 最终保留：**53 件**。
 - 涅奥遗物池：**30 件，全部排除**。
 - 你特别点名的「牡蛎、诅咒珍珠、扭蛋」均在涅奥池内，因此也已随涅奥池整体排除。
 
-## 最终保留清单（61 件）
-
-### 达尔夫（1 件）
-
-- **尘封魔典**（Dusty Tome）
-  - 拾起时，获得一张[gold]先古牌[/gold]。
+## 最终保留清单（53 件）
 
 ### 诺努佩佩（10 件）
 
@@ -29,8 +24,6 @@
   - 在每场战斗开始时，用随机[gold]药水[/gold]将你的空药水栏位填满。
 - **钻石头冠**（Diamond Diadem）
   - 战斗开始时获得[blue]20[/blue]点[gold]格挡[/gold]。你的[gold]格挡[/gold]不会在你的[blue]第2[/blue]回合开始前被移除。
-- **皮草大衣**（Fur Coat）
-  - 拾起时，随机标记[blue]8[/blue]处战斗。这些战斗中的敌人将只有[blue]1[/blue]点生命。
 - **亮片**（Glitter）
   - 为之后的所有卡牌奖励[gold]附魔[/gold]：[purple]华彩[/purple]。
 - **珠宝盒**（Jewelry Box）
@@ -44,8 +37,6 @@
 
 - **炼金箱**（Alchemical Coffer）
   - 拾起时，获得[blue]4[/blue]个放有随机[gold]药水[/gold]的药水栏位。
-- **古老牙齿**（Archaic Tooth）
-  - 拾起时，将一张初始卡牌[gold]变化[/gold]为先古版本。
 - **浮木**（Driftwood）
   - 你可以在每一个卡牌奖励中重掷一次。
 - **放电异虾**（Electric Shrymp）
@@ -73,8 +64,6 @@
   - 你在每场战斗中第一次没有打出任何牌就结束回合时，[gold]消耗[/gold]所有[gold]手牌[/gold]然后进行一个额外回合。
 - **佩尔之肉**（Pael's Flesh）
   - 从你的第[blue]3[/blue]回合开始，在回合开始时额外获得[energy:1]。
-- **佩尔的增生组织**（Pael's Growth）
-  - 拾起时，从[gold]牌组[/gold]中选择一张牌，为其[gold]附魔[/gold]：[purple]克隆[/purple]。
 - **佩尔之角**（Pael's Horn）
   - 拾起时，将[blue]2[/blue]张[gold]放松[/gold]加入你的[gold]牌组[/gold]。
 - **佩尔的士兵**（Pael's Legion）
@@ -100,12 +89,8 @@
   - 在你的回合开始时，获得[blue]7[/blue]点[gold]格挡[/gold]。
 - **带刺手甲**（Spiked Gauntlets）
   - 在每回合开始时获得[energy:1]。能力牌的耗能增加[blue]1[/blue][energy:1]。
-- **坦克斯的哨子**（Tanx's Whistle）
-  - 拾起时，将[blue]1[/blue]张[gold]吹哨[/gold]加入你的[gold]牌组[/gold]。
 - **投斧**（Throwing Axe）
   - 你在每场战斗中打出的第一张牌会多打出一次。
-- **三刃回旋镖**（Tri-Boomerang）
-  - 从你的[gold]牌组[/gold]中选择[blue]3[/blue]张攻击牌。为这些牌[gold]附魔[/gold]：[purple]本能[/purple]。
 - **战锤**（War Hammer）
   - 每当你击败一名[gold]精英[/gold]敌人的时候，随机[gold]升级[/gold][blue]4[/blue]张牌。
 
@@ -113,8 +98,6 @@
 
 - **大～抱抱**（Biiig Hug）
   - 拾起时，从你的[gold]牌组[/gold]中移除[blue]4[/blue]张牌。每当你的[gold]抽牌堆[/gold]打乱洗牌时，将一张[gold]煤灰[/gold]加入你的[gold]抽牌堆[/gold]。
-- **黄金罗盘**（Golden Compass）
-  - 拾起时，将第[blue]2[/blue][gold]阶段[/gold]的地图替换为一条特殊的直道。
 - **营养汤**（Nutritious Soup）
   - 拾起时，为你[gold]牌组[/gold]中的所有“[gold]打击[/gold]”[gold]附魔[/gold]：[purple]特兹卡塔拉的余烬[/purple]
 - **南瓜蜡烛**（Pumpkin Candle）
@@ -152,8 +135,17 @@
   - 拾起时，从你的[gold]牌组[/gold]中移除[blue]3[/blue]张牌。将一张[red]愚行[/red]加入你的[gold]牌组[/gold]。
 - **原初之爪**（Sere Talon）
   - 拾起时，失去[blue]9[/blue]点最大生命值，将[blue]3[/blue]张[purple]许愿[/purple]加入你的[gold]牌组[/gold]。
-- **低语耳环**（Whispering Earring）
-  - 在每个回合开始时，获得[energy:1]。[red]瓦库将接管你的第一回合。[/red]
+
+## 本次决定不移植的遗物（8 件）
+
+- 尘封魔典（Dusty Tome）
+- 皮草大衣（Fur Coat）
+- 古老牙齿（Archaic Tooth）
+- 佩尔的增生组织（Pael's Growth）
+- 三刃回旋镖（Tri-Boomerang）
+- 坦克斯的哨子（Tanx's Whistle）
+- 黄金罗盘（Golden Compass）
+- 低语耳环（Whispering Earring）
 
 ## 排除项
 
