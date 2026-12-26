@@ -1,0 +1,49 @@
+name: Build Mod
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Java 8
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '8'
+          cache: maven
+      - name: Prepare game and modding libraries
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p lib build-deps
+          curl -fL --retry 3 https://github.com/ModinMobileSTS/SlayTheAmethystModdedDependence/releases/download/deps-20260305/build-deps.tar.gz -o /tmp/build-deps.tar.gz
+          tar -tzf /tmp/build-deps.tar.gz | head -40
+          tar -xzf /tmp/build-deps.tar.gz -C build-deps
+          GAME_JAR="$(find build-deps -type f \( -name 'desktop.jar' -o -name 'desktop-1.0.jar' \) | head -1)"
+          if [ -z "$GAME_JAR" ]; then
+            echo "::error::desktop.jar was not found in the dependency bundle."
+            exit 1
+          fi
+          cp "$GAME_JAR" lib/desktop.jar
+          curl -fL --retry 3 https://github.com/bwwq/ModTheSpire/releases/download/v3.31.0/ModTheSpire.jar -o lib/ModTheSpire.jar
+          curl -fL --retry 3 https://github.com/daviscook477/BaseMod/releases/download/v5.5.0/BaseMod.jar -o lib/BaseMod.jar
+          test -s lib/desktop.jar
+          test -s lib/ModTheSpire.jar
+          test -s lib/BaseMod.jar
+          ls -lh lib/
+      - name: Build
+        run: mvn -B -ntp clean package
+      - name: Upload mod JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: AncientRelicsSTS1
+          path: target/AncientRelicsSTS1.jar
+          if-no-files-found: error
+          retention-days: 30
